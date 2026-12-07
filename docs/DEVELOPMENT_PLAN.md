@@ -15,12 +15,12 @@ The project is divided into six main responsibilities.
 
 | Team Member | Responsibility | Main Files |
 |---|---|---|
-| Member 1 | Data Models and Board | models.py, board.py |
-| Member 2 | Dice and Game Mechanics | dice.py, game.py |
-| Member 3 | Rules and Move Validation | rules.py |
-| Member 4 | Artificial Intelligence | ai.py |
-| Member 5 | Graphical User Interface | gui.py |
-| Member 6 | Integration, Testing and Documentation | main.py, tests/, docs/ |
+| Islam Soliman | Data Models and Board | models.py, board.py |
+| Saif Hossam | Dice and Game Mechanics | dice.py, game.py |
+| Ahmed Omar | Rules and Move Validation | rules.py |
+| Mohamed Al-Saudi | Artificial Intelligence | ai.py |
+| Saif Khalifa | Graphical User Interface | gui.py |
+| Zaid Wael | Integration, Testing and Documentation | main.py, tests/, docs/ |
 
 Replace Member 1–6 with the actual team members.
 
