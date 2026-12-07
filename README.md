@@ -94,13 +94,13 @@ backgammon-ai/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Mohamed-Al-Saudi/Bachgammon-AI.git
+git clone https://github.com/Mohamed-Al-Saudi/Backgammon-AI.git
 ```
 
 ### 2. Navigate to the Project
 
 ```bash
-cd backgammon-ai
+cd Backgammon-AI
 ```
 
 ### 3. Create a Virtual Environment
