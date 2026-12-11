@@ -185,7 +185,8 @@ class Rules:
 
         The method enforces:
         - Maximum possible dice usage.
-        - Higher die rule when only one of two different dice can be used.
+        - Higher die rule when only one of two different
+          dice can be used.
         - Four moves for doubles.
         """
 
